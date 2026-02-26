@@ -1,0 +1,9 @@
+{
+  "name": "OnCar - Mobilidade Urbana",
+  "description": "Aplicativo premium de mobilidade com rastreamento em tempo real e insights inteligentes via Gemini AI.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone",
+    "camera"
+  ]
+}

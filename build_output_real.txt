@@ -1,0 +1,41 @@
+﻿
+> oncar-app@1.0.0 build
+> tsc && vite build
+
+App.tsx(3,99): error TS6133: 'Driver' is declared but its value is never read.
+App.tsx(14,1): error TS6133: 'ChatOverlay' is declared but its value is never read.
+App.tsx(15,1): error TS6133: 'DriverRideRequest' is declared but its value is never read.
+App.tsx(17,1): error TS6133: 'DriverFinishOverlay' is declared but its value is never read.
+App.tsx(45,10): error TS6133: 'isChatOpen' is declared but its value is never read.
+App.tsx(46,10): error TS6133: 'chatMessages' is declared but its value is never read.
+App.tsx(47,10): error TS6133: 'gpsStatus' is declared but its value is never read.
+App.tsx(49,10): error TS6133: 'showCancelConfirm' is declared but its value is never read.
+App.tsx(50,10): error TS6133: 'showFinishSummary' is declared but its value is never read.
+App.tsx(51,10): error TS6133: 'isOnline' is declared but its value is never read.
+App.tsx(63,23): error TS6133: 'setDriverStats' is declared but its value is never read.
+App.tsx(119,75): error TS7006: Parameter '_event' implicitly has an 'any' type.
+App.tsx(119,83): error TS7006: Parameter 'session' implicitly has an 'any' type.
+App.tsx(223,120): error TS7006: Parameter 'payload' implicitly has an 'any' type.
+components/AdminDashboard.tsx(40,39): error TS7006: Parameter 'acc' implicitly has an 'any' type.
+components/AdminDashboard.tsx(40,44): error TS7006: Parameter 'curr' implicitly has an 'any' type.
+components/AdminDashboard.tsx(41,40): error TS7006: Parameter 't' implicitly has an 'any' type.
+components/AdminDashboard.tsx(42,38): error TS7006: Parameter 't' implicitly has an 'any' type.
+components/BottomSheet.tsx(29,3): error TS6133: 'paymentMethods' is declared but its value is never read.
+components/BottomSheet.tsx(31,3): error TS6133: 'onPaymentSelect' is declared but its value is never read.
+components/BottomSheet.tsx(37,3): error TS6133: 'appliedCoupon' is declared but its value is never read.
+components/BottomSheet.tsx(42,18): error TS6133: 'setRating' is declared but its value is never read.
+components/BottomSheet.tsx(44,10): error TS6133: 'couponError' is declared but its value is never read.
+components/BottomSheet.tsx(48,9): error TS6133: 'handleApply' is declared but its value is never read.
+components/KYCScreen.tsx(13,60): error TS6133: 'userRole' is declared but its value is never read.
+components/KYCScreen.tsx(17,10): error TS6133: 'loading' is declared but its value is never read.
+components/LoginScreen.tsx(16,52): error TS6133: 'onLogin' is declared but its value is never read.
+components/MapContainer.tsx(2,36): error TS6133: 'useState' is declared but its value is never read.
+components/MapContainer.tsx(17,64): error TS6133: 'userRole' is declared but its value is never read.
+components/MapContainer.tsx(17,74): error TS6133: 'isDriverOnline' is declared but its value is never read.
+components/SupportCenter.tsx(14,64): error TS6133: 'userRole' is declared but its value is never read.
+components/SupportCenter.tsx(21,10): error TS6133: 'loading' is declared but its value is never read.
+components/SupportCenter.tsx(21,19): error TS6133: 'setLoading' is declared but its value is never read.
+components/VoiceAssistant.tsx(98,31): error TS18048: 'msg.serverContent.modelTurn.parts' is possibly 'undefined'.
+components/VoiceAssistant.tsx(112,15): error TS18048: 'msg.toolCall.functionCalls' is possibly 'undefined'.
+components/VoiceAssistant.tsx(113,26): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
